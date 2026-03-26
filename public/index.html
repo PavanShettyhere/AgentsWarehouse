@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Content Creation Office</title>
+    <link rel="stylesheet" href="./assets/styles/main.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="brand-strip">
+        <div>
+          <p class="eyebrow">Autonomous Studio</p>
+          <h1>Content Creation Office</h1>
+        </div>
+        <p class="brand-copy">
+          A tycoon-style AI production floor where each agent moves through the
+          office and produces real campaign outputs while you supervise the run.
+        </p>
+      </header>
+
+      <main class="experience-shell">
+        <section class="simulation-board">
+          <div class="hud-stack" id="hud-stack"></div>
+
+          <div class="day-note" id="day-note"></div>
+
+          <aside class="mission-console panel">
+            <div class="console-heading">
+              <div>
+                <p class="eyebrow">Mission Control</p>
+                <h2>Office Queue</h2>
+              </div>
+              <span class="pill-tag" id="mission-status">Idle</span>
+            </div>
+
+            <form id="command-form" class="command-form">
+              <label class="field-shell">
+                <span>High-Level Brief</span>
+                <textarea
+                  id="command-input"
+                  name="command"
+                  maxlength="220"
+                  placeholder="Create a YouTube video about AI trends for startup founders"
+                ></textarea>
+              </label>
+              <button class="primary-button" type="submit">Launch Mission</button>
+            </form>
+
+            <div class="quick-prompt-row" id="quick-prompts"></div>
+
+            <div class="active-brief-card" id="active-brief-card"></div>
+
+            <div class="queue-panel">
+              <div class="mini-heading">
+                <h3>Task Queue</h3>
+                <span class="pill-tag" id="queue-badge">0 queued</span>
+              </div>
+              <div id="queue-list" class="queue-list"></div>
+            </div>
+
+            <div class="console-controls">
+              <div class="speed-controls">
+                <button class="speed-button is-active" data-speed="1" type="button">1x</button>
+                <button class="speed-button" data-speed="2" type="button">2x</button>
+                <button class="speed-button" data-speed="4" type="button">4x</button>
+              </div>
+              <button class="ghost-button" id="pause-button" type="button">Pause</button>
+            </div>
+
+            <div class="selected-agent-card" id="selected-agent-card"></div>
+          </aside>
+
+          <div class="office-frame">
+            <canvas id="office-canvas" aria-label="Isometric office simulation"></canvas>
+            <div id="floating-layer" class="floating-layer"></div>
+          </div>
+        </section>
+
+        <section class="team-strip panel">
+          <div class="mini-heading">
+            <h2>Team Floor</h2>
+            <span class="pill-tag">Working agents</span>
+          </div>
+          <div id="team-strip" class="team-strip-grid"></div>
+        </section>
+
+        <section class="operations-grid">
+          <article class="panel content-panel">
+            <div class="mini-heading">
+              <h2>Real Workbench</h2>
+              <span class="pill-tag" id="files-badge">No files</span>
+            </div>
+            <div id="work-files" class="work-files"></div>
+          </article>
+
+          <article class="panel content-panel">
+            <div class="mini-heading">
+              <h2>Agent Channel</h2>
+              <span class="pill-tag">Structured handoffs</span>
+            </div>
+            <div id="activity-log" class="activity-log"></div>
+          </article>
+
+          <article class="panel content-panel">
+            <div class="mini-heading">
+              <h2>Published Package</h2>
+              <span class="pill-tag" id="package-badge">Pending</span>
+            </div>
+            <div id="package-output" class="package-output"></div>
+            <div class="upgrade-section">
+              <div class="mini-heading">
+                <h3>Office Upgrades</h3>
+                <span class="pill-tag">Tycoon loop</span>
+              </div>
+              <div id="upgrade-list" class="upgrade-list"></div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./assets/js/main.js"></script>
+  </body>
+</html>
