@@ -1,0 +1,9 @@
+{
+  "name": "content-creation-office",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive AI-powered content office simulation",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
