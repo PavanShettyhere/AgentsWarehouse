@@ -17,6 +17,7 @@
   const logEl = document.getElementById("activity-log");
   const queueBadge = document.getElementById("queue-badge");
   const upgradeList = document.getElementById("upgrade-list");
+  const pauseButton = document.getElementById("pause-button");
   const form = document.getElementById("command-form");
   const input = document.getElementById("command-input");
   const quickPrompts = Array.from(document.querySelectorAll(".quick-prompt"));
@@ -196,6 +197,7 @@
     qualityBoost: 0,
     revenueBoost: 0,
     completedRuns: 0,
+    paused: false,
     queue: [],
     activeWorkflow: null,
     deliverables: [],
@@ -1153,10 +1155,24 @@
     });
   });
 
+  pauseButton.addEventListener("click", () => {
+    state.paused = !state.paused;
+    pauseButton.textContent = state.paused ? "Resume" : "Pause";
+    pushLog("Office HUD", state.paused ? "Simulation paused." : "Simulation resumed.");
+  });
+
   let lastFrame = performance.now();
   function tick(now) {
     const dt = Math.min(0.05, (now - lastFrame) / 1000) * state.speedMultiplier;
     lastFrame = now;
+    if (state.paused) {
+      drawOffice();
+      renderOverlay();
+      buildHud();
+      renderTimeline();
+      requestAnimationFrame(tick);
+      return;
+    }
     state.now += dt;
     state.officeMinutes += dt * 14;
     updateWorkflow();
