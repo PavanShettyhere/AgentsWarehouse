@@ -1,0 +1,96 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="640" y1="0" x2="640" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69CDFE"/>
+      <stop offset="1" stop-color="#C8FAF7"/>
+    </linearGradient>
+    <linearGradient id="wallA" x1="244" y1="192" x2="1004" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D99A34"/>
+      <stop offset="1" stop-color="#FFDF78"/>
+    </linearGradient>
+    <linearGradient id="wallB" x1="1004" y1="192" x2="1146" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5CC63"/>
+      <stop offset="1" stop-color="#D29B37"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1280" height="720" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#1C3957" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <path d="M192 470L646 628L1146 460L692 302L192 470Z" fill="#EDF2F6"/>
+    <path d="M192 470L646 628V684L192 526V470Z" fill="#DDE5EB"/>
+    <path d="M646 628L1146 460V516L646 684V628Z" fill="#C6D0D9"/>
+    <path d="M244 352L692 198L1004 306L556 460L244 352Z" fill="#F4F7FA"/>
+    <path d="M244 352L244 192L1004 192V306L556 460L244 352Z" fill="url(#wallA)"/>
+    <path d="M1004 192V306L1146 460V300L1004 192Z" fill="url(#wallB)"/>
+
+    <path d="M515 218L677 162L778 198L616 255L515 218Z" fill="#B94E47"/>
+    <path d="M515 218V130L616 167V255L515 218Z" fill="#7A241E"/>
+    <path d="M616 255V167L778 112V198L616 255Z" fill="#95312B"/>
+
+    <path d="M694 198L789 165L855 189L760 222L694 198Z" fill="#B54B43"/>
+    <path d="M694 198V124L760 148V222L694 198Z" fill="#8A2C27"/>
+    <path d="M760 222V148L855 115V189L760 222Z" fill="#A83D36"/>
+
+    <g fill="#E8C39B">
+      <path d="M315 452L369 470L420 454L366 436L315 452Z"/>
+      <path d="M432 492L486 510L537 494L483 476L432 492Z"/>
+      <path d="M555 534L609 552L660 536L606 518L555 534Z"/>
+      <path d="M568 424L622 442L673 426L619 408L568 424Z"/>
+      <path d="M688 462L742 480L793 464L739 446L688 462Z"/>
+      <path d="M804 503L858 521L909 505L855 487L804 503Z"/>
+      <path d="M443 371L497 389L548 373L494 355L443 371Z"/>
+      <path d="M682 352L736 370L787 354L733 336L682 352Z"/>
+    </g>
+
+    <g fill="#6760A8">
+      <ellipse cx="410" cy="452" rx="18" ry="24"/>
+      <ellipse cx="527" cy="493" rx="18" ry="24"/>
+      <ellipse cx="650" cy="534" rx="18" ry="24"/>
+      <ellipse cx="663" cy="424" rx="18" ry="24"/>
+      <ellipse cx="783" cy="462" rx="18" ry="24"/>
+      <ellipse cx="899" cy="503" rx="18" ry="24"/>
+      <ellipse cx="538" cy="371" rx="18" ry="24"/>
+      <ellipse cx="777" cy="352" rx="18" ry="24"/>
+    </g>
+
+    <rect x="77" y="56" width="312" height="102" rx="22" fill="#FFF8EE"/>
+    <rect x="30" y="44" width="95" height="95" rx="22" fill="#F7BE48"/>
+    <text x="77" y="103" font-family="Arial" font-size="44" font-weight="700" fill="#2B2F36">$7,284</text>
+    <rect x="110" y="122" width="248" height="14" rx="7" fill="#CCD3DA"/>
+    <rect x="110" y="122" width="176" height="14" rx="7" fill="#D3AC18"/>
+
+    <rect x="936" y="164" width="154" height="114" rx="18" fill="#F8F9FC"/>
+    <text x="976" y="210" font-family="Arial" font-size="26" font-weight="700" fill="#25AB58">+$3</text>
+    <text x="1027" y="210" font-family="Arial" font-size="48" font-weight="700" fill="#2B2F36">$</text>
+    <rect x="955" y="226" width="55" height="36" rx="8" fill="#E35C4C"/>
+    <rect x="1018" y="226" width="55" height="36" rx="8" fill="#55C868"/>
+
+    <g>
+      <ellipse cx="896" cy="260" rx="20" ry="12" fill="#000" fill-opacity="0.14"/>
+      <circle cx="896" cy="231" r="14" fill="#F2D1B1"/>
+      <rect x="881" y="243" width="30" height="31" rx="10" fill="#FFA149"/>
+      <rect x="886" y="269" width="8" height="22" rx="4" fill="#2D2F36"/>
+      <rect x="898" y="269" width="8" height="22" rx="4" fill="#2D2F36"/>
+    </g>
+
+    <g>
+      <ellipse cx="983" cy="311" rx="20" ry="12" fill="#000" fill-opacity="0.14"/>
+      <circle cx="983" cy="282" r="14" fill="#F2D1B1"/>
+      <rect x="968" y="294" width="30" height="31" rx="10" fill="#F26EA2"/>
+      <rect x="973" y="320" width="8" height="22" rx="4" fill="#2D2F36"/>
+      <rect x="985" y="320" width="8" height="22" rx="4" fill="#2D2F36"/>
+    </g>
+
+    <g>
+      <ellipse cx="627" cy="444" rx="20" ry="12" fill="#000" fill-opacity="0.14"/>
+      <circle cx="627" cy="415" r="14" fill="#F2D1B1"/>
+      <rect x="612" y="427" width="30" height="31" rx="10" fill="#6584FF"/>
+      <rect x="617" y="453" width="8" height="22" rx="4" fill="#2D2F36"/>
+      <rect x="629" y="453" width="8" height="22" rx="4" fill="#2D2F36"/>
+    </g>
+
+    <text x="640" y="664" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#173047">Centered tycoon-style AI production office</text>
+  </g>
+</svg>

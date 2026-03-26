@@ -1,0 +1,71 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" rx="32" fill="#F5F9FC"/>
+  <text x="80" y="90" font-family="Arial" font-size="42" font-weight="700" fill="#1E2732">How the office works</text>
+  <text x="80" y="130" font-family="Arial" font-size="22" fill="#63707C">One brief enters the office. Seven specialist agents produce a real content package.</text>
+
+  <g>
+    <rect x="74" y="186" width="150" height="88" rx="20" fill="#FFF1E7" stroke="#FFD1B0"/>
+    <text x="100" y="220" font-family="Arial" font-size="24" font-weight="700" fill="#D96D27">User Brief</text>
+    <text x="100" y="250" font-family="Arial" font-size="18" fill="#7C6559">High-level task</text>
+  </g>
+
+  <g>
+    <rect x="284" y="170" width="170" height="106" rx="22" fill="#FFF4E6" stroke="#F6BE48"/>
+    <text x="317" y="213" font-family="Arial" font-size="26" font-weight="700" fill="#9A6610">Strategist</text>
+    <text x="317" y="244" font-family="Arial" font-size="18" fill="#6A5C4E">Campaign brief</text>
+  </g>
+
+  <g>
+    <rect x="520" y="170" width="170" height="106" rx="22" fill="#F3F9E7" stroke="#B7D76A"/>
+    <text x="555" y="213" font-family="Arial" font-size="26" font-weight="700" fill="#648420">Research</text>
+    <text x="555" y="244" font-family="Arial" font-size="18" fill="#5C6950">Signal packet</text>
+  </g>
+
+  <g>
+    <rect x="756" y="170" width="170" height="106" rx="22" fill="#FFF7DE" stroke="#FFD978"/>
+    <text x="800" y="213" font-family="Arial" font-size="26" font-weight="700" fill="#B97D10">Writer</text>
+    <text x="800" y="244" font-family="Arial" font-size="18" fill="#6F6651">Script draft</text>
+  </g>
+
+  <g>
+    <rect x="992" y="170" width="170" height="106" rx="22" fill="#FDEAF2" stroke="#F6B2CF"/>
+    <text x="1028" y="213" font-family="Arial" font-size="26" font-weight="700" fill="#C2427A">Designer</text>
+    <text x="1028" y="244" font-family="Arial" font-size="18" fill="#705E67">Visual board</text>
+  </g>
+
+  <g>
+    <rect x="478" y="380" width="170" height="106" rx="22" fill="#EAF0FF" stroke="#AFC2FF"/>
+    <text x="525" y="423" font-family="Arial" font-size="26" font-weight="700" fill="#4E69D4">Editor</text>
+    <text x="525" y="454" font-family="Arial" font-size="18" fill="#5D6880">Cut plan</text>
+  </g>
+
+  <g>
+    <rect x="706" y="380" width="170" height="106" rx="22" fill="#E8FBF5" stroke="#A7E6CF"/>
+    <text x="741" y="423" font-family="Arial" font-size="26" font-weight="700" fill="#19946E">Publisher</text>
+    <text x="741" y="454" font-family="Arial" font-size="18" fill="#526965">Release package</text>
+  </g>
+
+  <g>
+    <rect x="934" y="380" width="190" height="106" rx="22" fill="#FFF5D9" stroke="#F0D07A"/>
+    <text x="966" y="423" font-family="Arial" font-size="26" font-weight="700" fill="#AC8318">Analytics</text>
+    <text x="966" y="454" font-family="Arial" font-size="18" fill="#706A50">Forecast and KPIs</text>
+  </g>
+
+  <g>
+    <rect x="202" y="560" width="882" height="92" rx="24" fill="#1F2732"/>
+    <text x="232" y="607" font-family="Arial" font-size="30" font-weight="700" fill="#FFFFFF">Final content package</text>
+    <text x="232" y="635" font-family="Arial" font-size="19" fill="#D4DBE3">Strategy brief, research packet, script, design board, edit plan, release package, analytics forecast</text>
+  </g>
+
+  <g stroke="#88A0B8" stroke-width="6" stroke-linecap="round">
+    <path d="M224 230H284"/>
+    <path d="M454 223H520"/>
+    <path d="M690 223H756"/>
+    <path d="M926 223H992"/>
+    <path d="M841 276V330H563V380"/>
+    <path d="M926 276V330H791V380"/>
+    <path d="M1029 486V523"/>
+    <path d="M563 486V523H643"/>
+    <path d="M791 486V523H643"/>
+  </g>
+</svg>
